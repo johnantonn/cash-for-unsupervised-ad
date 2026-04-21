@@ -3,6 +3,11 @@ Repository for the corresponding full-paper accepted at the [LIDTA-2022 workshop
 
 **Note**: This repository initially served as the code repo for my thesis in **[Master of Artificial Intelligence](https://wms.cs.kuleuven.be/cs/studeren/master-artificial-intelligence)** programme at [KU Leuven](https://www.kuleuven.be/english/kuleuven) but it was later modified/extended to accommodate the relevant content of the LIDTA-2022 full-paper submission.
 
+> **Status:** Research archive — **not actively maintained**. The vendored `auto-sklearn` tree and Python stack reflect the paper-era environment; reproducing runs may require dependency pinning.
+
+## How to run
+
+Clone with submodules so `src/ML-stats` is present: `git clone --recurse-submodules …`. Configure `src/config.json`, install Python dependencies for `src/` and the vendored `auto-sklearn` as in the original setup, then run `src/autoad_main.py` (see existing instructions below).
 
 ## Description
 The code provides an experimental evaluation of how the structure of the validation set, i.e., its size and label bias, impacts the performance of different CASH search strategies within the context of anomaly detection.
@@ -31,7 +36,7 @@ Provide the experiment parameters in `src/config.json`:
 - `validation_set_sizes`: list of sizes for the validation set (20, 50, 100, 200)
 - `total_budget`: total duration of a single search
 - `per_run_budget`: minimum duration of a single run
-and run `auto_ad_main.py`.
+and run `src/autoad_main.py`.
 
 ## External links
 
