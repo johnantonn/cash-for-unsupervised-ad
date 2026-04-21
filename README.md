@@ -12,10 +12,16 @@ The code provides an experimental evaluation of how the structure of the validat
 - `src` directory contains the core implemntation code comprised of python scripts and notebooks. It also contains the `auto-sklearn` package which is modified to accommodate unsupervised anomaly detection tasks.
 - `results` directory contains the raw results of the paper for the different CASH search spaces.
 
+## Submodule / vendored dependencies
+
+**`auto-sklearn`**: This repository includes a **vendored** copy of a modified fork of auto-sklearn (it is no longer a Git submodule). A plain `git clone` is enough for the core code; you do not need to initialize `auto-sklearn` as a submodule.
+
+**`src/ML-stats`**: This path remains a Git submodule. If you need that dependency checked out, clone with `git clone --recurse-submodules` (or run `git submodule update --init --recursive` after clone) so `src/ML-stats` is populated.
+
 ## How to run the code
 Provide the experiment parameters in `src/config.json`:
 - `datasets`: list of datasets
-- `iterations`: list of iterations, i.e. different versions of the train/test splits (1, 2, ..., 10)
+- `iterations`: list of iterations, i.e., different versions of the train/test splits (1, 2, ..., 10)
 - `classifiers`: list of anomaly detectors
 - `search_space`: version of search space (sp1, sp2 or default)
 - `validation_set_split_strategies`: list of strategies to split the validation set (stratified, balanced)
