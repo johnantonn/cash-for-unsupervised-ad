@@ -9,7 +9,8 @@ The code provides an experimental evaluation of how the structure of the validat
 
 ## Contents
 - `data` directory contains a sub-directory of the `original` datasets used in the experiments, while the `processed` sub-directory is created by `src/notebooks/dataset_preprocessor.ipynb` notebook.
-- `src` directory contains the core implemntation code comprised of python scripts and notebooks. It also contains the `auto-sklearn` package which is modified to accommodate unsupervised anomaly detection tasks.
+- `src` directory contains the core implementation code comprised of python scripts and notebooks.
+- `auto-sklearn` at the repository root is a **vendored** copy of a modified fork of auto-sklearn used for unsupervised anomaly detection in this project.
 - `results` directory contains the raw results of the paper for the different CASH search spaces.
 
 ## Submodule / vendored dependencies
