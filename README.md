@@ -17,6 +17,8 @@ The code provides an experimental evaluation of how the structure of the validat
 
 **`auto-sklearn`**: This repository includes a **vendored** copy of a modified fork of auto-sklearn (it is no longer a Git submodule). A plain `git clone` is enough for the core code; you do not need to initialize `auto-sklearn` as a submodule.
 
+**Provenance:** The bundled `auto-sklearn/` code is a modified **fork of** [**automl/auto-sklearn**](https://github.com/automl/auto-sklearn). The vendored tree matches Git commit `e64e530520cef851c7d79d1ca55d994283195988` (the submodule revision used before vendoring), which records where this work sat relative to that upstream project at the time.
+
 **`src/ML-stats`**: This path remains a Git submodule. If you need that dependency checked out, clone with `git clone --recurse-submodules` (or run `git submodule update --init --recursive` after clone) so `src/ML-stats` is populated.
 
 ## How to run the code
